@@ -11,6 +11,7 @@ NEXUS connects cybersecurity, infrastructure, knowledge management, automation a
 - Resource optimization, recovery planning and continuous learning
 
 ## Related initiatives
+- [ACH-EHM](https://github.com/Archulet50/ACH-EHM) — endpoint monitoring, baseline validation and continuous assurance engineering
 - [Project NOMAD](https://github.com/Archulet50/Project-NOMAD) — Linux infrastructure and resilience
 - [SOC analyst portfolio](https://github.com/Archulet50/soc-analyst-portfolio) — detection and response
 - [CyberLab](https://github.com/Archulet50/CyberLab) — practical technical development
